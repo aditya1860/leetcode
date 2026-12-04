@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/aditya1860/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0409-longest-palindrome](https://github.com/aditya1860/leetcode/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/aditya1860/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/aditya1860/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya1860/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Heap (Priority Queue)
 |  |
