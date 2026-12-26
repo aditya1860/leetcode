@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/aditya1860/leetcode/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/aditya1860/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1678-goal-parser-interpretation](https://github.com/aditya1860/leetcode/tree/master/1678-goal-parser-interpretation) |
+| [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/aditya1860/leetcode/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/aditya1860/leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aditya1860/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya1860/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
