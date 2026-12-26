@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/aditya1860/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/aditya1860/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/aditya1860/leetcode/tree/master/2057-smallest-index-with-equal-value) |
+| [2303-calculate-amount-paid-in-taxes](https://github.com/aditya1860/leetcode/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/aditya1860/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/aditya1860/leetcode/tree/master/2549-count-distinct-numbers-on-board) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/aditya1860/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/aditya1860/leetcode/tree/master/0054-spiral-matrix) |
 | [1518-water-bottles](https://github.com/aditya1860/leetcode/tree/master/1518-water-bottles) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya1860/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2303-calculate-amount-paid-in-taxes](https://github.com/aditya1860/leetcode/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2549-count-distinct-numbers-on-board](https://github.com/aditya1860/leetcode/tree/master/2549-count-distinct-numbers-on-board) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/aditya1860/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## String
