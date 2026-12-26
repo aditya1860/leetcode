@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/aditya1860/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0409-longest-palindrome](https://github.com/aditya1860/leetcode/tree/master/0409-longest-palindrome) |
 | [1748-sum-of-unique-elements](https://github.com/aditya1860/leetcode/tree/master/1748-sum-of-unique-elements) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/aditya1860/leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2549-count-distinct-numbers-on-board](https://github.com/aditya1860/leetcode/tree/master/2549-count-distinct-numbers-on-board) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/aditya1860/leetcode/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/aditya1860/leetcode/tree/master/3678-smallest-absent-positive-greater-than-average) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/aditya1860/leetcode/tree/master/0169-majority-element) |
 | [1748-sum-of-unique-elements](https://github.com/aditya1860/leetcode/tree/master/1748-sum-of-unique-elements) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/aditya1860/leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/aditya1860/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0409-longest-palindrome](https://github.com/aditya1860/leetcode/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/aditya1860/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/aditya1860/leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aditya1860/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya1860/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Heap (Priority Queue)
